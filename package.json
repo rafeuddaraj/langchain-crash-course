@@ -1,0 +1,8 @@
+{
+  "name": "my-server-manager",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix server install && npm --prefix client install && npm --prefix client run build",
+    "start": "cd server && node src/index.js"
+  }
+}
